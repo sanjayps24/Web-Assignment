@@ -1,2 +1,2 @@
 # 💻Web-Assignment
-## Sample User Interface(UI) Using The Front End Technologies.
+## Simple User Interface(UI) Using The Front End Technologies.
